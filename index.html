@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,17 +11,22 @@
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+    rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <script>
     try {
       var t = localStorage.getItem('portfolio-theme');
       if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
-    } catch (e) {}
+    } catch (e) { }
   </script>
 </head>
+
 <body>
   <header class="header">
     <div class="wrap">
@@ -33,73 +39,114 @@
         <a href="#contacto">Contacto</a>
       </nav>
       <div class="header-actions">
-        <button id="theme-toggle" class="icon-btn sm" type="button" aria-label="Cambiar entre modo claro y oscuro"><span id="theme-icon" class="material-symbols-outlined icon-lg">dark_mode</span></button>
+        <button id="theme-toggle" class="icon-btn sm" type="button" aria-label="Cambiar entre modo claro y oscuro"><span
+            id="theme-icon" class="material-symbols-outlined icon-lg">dark_mode</span></button>
         <a href="#contacto" class="btn btn-primary btn-sm only-mobile">Contacto</a>
       </div>
     </div>
   </header>
 
   <main>
-    <section id="portada"><div class="wrap">
-      <div class="section-head"><h2 class="section-title">Perfil profesional</h2></div>
-      <div class="card card-lg"><div class="hero">
-        <div class="photo" id="photo"></div>
-        <div class="hero-info">
-          <div><p class="label" id="kicker"></p><h1 id="title"></h1></div>
-          <p class="lead" id="intro"></p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" data-cv href="#"><span class="material-symbols-outlined">download</span>Descargar CV (PDF)</a>
-            <div class="socials" id="socials"></div>
+    <section id="portada">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title">Perfil profesional</h2>
+        </div>
+        <div class="card card-lg">
+          <div class="hero">
+            <div class="photo" id="photo"></div>
+            <div class="hero-info">
+              <div>
+                <p class="label" id="kicker"></p>
+                <h1 id="title"></h1>
+              </div>
+              <p class="lead" id="intro"></p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" data-cv href="#"><span
+                    class="material-symbols-outlined">download</span>Descargar CV (PDF)</a>
+                <div class="socials" id="socials"></div>
+              </div>
+            </div>
           </div>
         </div>
-      </div></div>
-    </div></section>
+      </div>
+    </section>
 
-    <section id="proyectos-principales"><div class="wrap">
-      <div class="section-head"><h2 class="section-title">Proyectos principales</h2>
-        <p class="muted" style="max-width:65ch">Aplicaciones web full stack completas con autenticación, base de datos y despliegue en producción.</p></div>
-      <div id="featured"></div>
-    </div></section>
-
-    <section id="proyectos-pequenos"><div class="wrap">
-      <div class="section-head"><h2 class="section-title">Proyectos pequeños</h2>
-        <p class="muted" style="max-width:65ch">Scripts, componentes reutilizables y utilidades enfocadas en un solo problema.</p></div>
-      <div id="small"></div>
-    </div></section>
-
-    <section id="conocimientos"><div class="wrap">
-      <div class="section-head"><h2 class="section-title">Conocimientos</h2>
-        <p class="muted" style="max-width:65ch">Tecnologías con las que trabajo de forma habitual en proyectos personales y académicos.</p></div>
-      <div class="grid c2" id="skills"></div>
-    </div></section>
-
-    <section id="certificaciones"><div class="wrap">
-      <div class="section-head"><h2 class="section-title">Certificaciones</h2>
-        <p class="muted" style="max-width:65ch">Cursos y credenciales verificables en desarrollo web, bases de datos y nube.</p></div>
-      <div class="grid c3" id="certs"></div>
-      <div class="more"><button class="btn" id="certs-more" type="button">Ver más</button></div>
-    </div></section>
-
-    <section id="contacto"><div class="wrap">
-      <div class="card card-lg contact">
-        <div class="contact-info">
-          <h2 class="section-title">Hablemos</h2>
-          <p class="muted" id="contact-text"></p>
-          <div class="contact-links" id="contact-links"></div>
+    <section id="proyectos-principales">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title">Proyectos principales</h2>
+          <p class="muted" style="max-width:65ch">Aplicaciones web full stack completas con autenticación, base de datos
+            y despliegue en producción.</p>
         </div>
-        <div class="cta">
-          <a class="btn btn-primary" data-cv href="#"><span class="material-symbols-outlined">download</span>Descargar CV (PDF)</a>
-          <a class="btn" id="cta-github" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a class="btn" id="cta-linkedin" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <div id="featured"></div>
+      </div>
+    </section>
+
+    <section id="proyectos-pequenos">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title">Proyectos pequeños</h2>
+          <p class="muted" style="max-width:65ch">Scripts, componentes reutilizables y utilidades enfocadas en un solo
+            problema.</p>
+        </div>
+        <div id="small"></div>
+      </div>
+    </section>
+
+    <section id="conocimientos">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title">Conocimientos</h2>
+          <p class="muted" style="max-width:65ch">Tecnologías con las que trabajo de forma habitual en proyectos
+            personales y académicos.</p>
+        </div>
+        <div class="grid c2" id="skills"></div>
+      </div>
+    </section>
+
+    <section id="certificaciones">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title">Certificaciones</h2>
+          <p class="muted" style="max-width:65ch">Cursos y credenciales verificables en desarrollo web, bases de datos y
+            nube.</p>
+        </div>
+        <div class="grid c3" id="certs"></div>
+        <div class="more"><button class="btn" id="certs-more" type="button">Ver más</button></div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="wrap">
+        <div class="card card-lg contact">
+          <div class="contact-info">
+            <h2 class="section-title">Hablemos</h2>
+            <p class="muted" id="contact-text"></p>
+            <div class="contact-links" id="contact-links"></div>
+          </div>
+          <div class="cta">
+            <a class="btn btn-primary" data-cv href="#"><span class="material-symbols-outlined">download</span>Descargar
+              CV (PDF)</a>
+            <a class="btn" id="cta-github" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn" id="cta-linkedin" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
         </div>
       </div>
-    </div></section>
+    </section>
   </main>
 
-  <footer class="footer"><div class="wrap"><p id="footer-left"></p><p id="footer-right"></p></div></footer>
-  <button id="to-top" class="icon-btn to-top" type="button" aria-label="Volver arriba"><span class="material-symbols-outlined icon-lg">arrow_upward</span></button>
+  <footer class="footer">
+    <div class="wrap">
+      <p id="footer-left"></p>
+      <p id="footer-right"></p>
+    </div>
+  </footer>
+  <button id="to-top" class="icon-btn to-top" type="button" aria-label="Volver arriba"><span
+      class="material-symbols-outlined icon-lg">arrow_upward</span></button>
 
   <script src="js/data.js"></script>
   <script src="js/app.js"></script>
 </body>
+
 </html>
