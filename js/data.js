@@ -30,18 +30,43 @@ const PROFILE = {
    image: ruta o URL (si la dejas vacía, muestra un recuadro).      */
 const FEATURED_PROJECTS = [
   {
-    title: "Khipu — Control de Gastos y Presupuestos",
-    category: "Finanzas personales",
-    tags: ["Next.js", "TypeScript", "PostgreSQL", "Prisma"],
-    image: "assets/proyectos/proyecto-1.png",
-    web: "#",
-    github: "#",
-    does: "Registra ingresos y gastos recurrentes, clasifica movimientos por categoría y genera reportes mensuales exportables.",
-    solves:
-      "Reemplaza hojas de cálculo manuales propensas a errores por alertas tempranas cuando una categoría supera el 80 % del presupuesto.",
-    used: "Next.js App Router, API REST tipada con TypeScript, Prisma ORM sobre PostgreSQL y autenticación con JWT en cookies seguras.",
+    title: "Smart Talent Group — Plataforma Interna (Oficial)",
+    category: "Sistema Empresarial / Prácticas",
+    tags: ["Laravel", "PHP", "MySQL", "Vite", "Bootstrap", "Artillery"],
+    image: "assets/proyectos/stg-platform.png",
+    web: "#", // Pon tu enlace si es público
+    github: "#", // Pon tu enlace de GitHub
+    does: "Plataforma web integral para gestionar y agilizar el flujo administrativo interno de la empresa.",
+    solves: "Automatiza procesos manuales y asegura la integridad de los datos, escalando un prototipo inicial a un sistema de nivel producción con pruebas de carga.",
+    used: "Laravel con Blade y Vite para el frontend, MySQL para la base de datos, PNPM para gestión de paquetes y pruebas de calidad con PHPUnit, Dusk y Artillery.",
     featured: true,
-    date: "2026-02",
+    date: "2026-12",
+  },
+  {
+    title: "Smart Talent Group — Capstone (Prototipo Funcional)",
+    category: "Proyecto Académico",
+    tags: ["Laravel", "PHP", "MySQL", "Vite", "NPM"],
+    image: "assets/proyectos/stg-capstone.png",
+    web: "#",
+    github: "#", 
+    does: "Prototipo funcional inicial para la gestión administrativa, desarrollado como proyecto de curso.",
+    solves: "Estableció la arquitectura base y los flujos críticos del sistema, validando la idea de negocio antes de construir la versión robusta.",
+    used: "Laravel, PHP, MySQL (base de datos stg-capstone), Vite, Bootstrap y NPM para la gestión de dependencias.",
+    featured: true,
+    date: "2026-07",
+  },
+  {
+    title: "BohoVestire — Inventario y Finanzas Móvil",
+    category: "App Móvil / Proyecto Personal",
+    tags: ["Kotlin", "Jetpack Compose", "Android", "Room", "MVVM"],
+    image: "assets/proyectos/bohovestire.png",
+    web: "#", // Si no tiene web, déjalo en "#"
+    github: "#", 
+    does: "Aplicación móvil nativa para Android que gestiona inventario de productos, clientes, deudas y finanzas personales de forma local.",
+    solves: "Elimina el uso de cuadernos o Excel al permitir exportar estados de cuenta en imagen para WhatsApp, generar reportes en Excel y proteger datos financieros con huella y modo privado.",
+    used: "Kotlin con Jetpack Compose para UI declarativa, arquitectura MVVM, Room para base de datos local, StateFlow, WorkManager para tareas en segundo plano y Coil para imágenes.",
+    featured: true,
+    date: "2026-11",
   },
   {
     title: "TurnoFácil — Reservas para Estudios",
